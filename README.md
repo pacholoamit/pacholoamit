@@ -22,7 +22,7 @@
 
 :octocat: I joined Github on `21 Aug 2020`.
 
-:people_hugging: I contributed to `51` repositories , made `28041` commits and made `1219` PRs.
+:people_hugging: I contributed to `51` repositories , made `28155` commits and made `1224` PRs.
 
 <img src="./assets/code.gif" width="390" align="right" alt="Animated loop of code being written" />
 <p>🔭 I'm currently working on <b> Distributed systems </b></p>
